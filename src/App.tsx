@@ -50,7 +50,7 @@ const App: React.FC = () => {
             <p>Loading movies...</p>
           </div>
         ) : (
-          movieRows.map((row, index) => (
+          movieRows.map((row) => (
             <MovieRow 
               key={row.title} 
               title={row.title} 
